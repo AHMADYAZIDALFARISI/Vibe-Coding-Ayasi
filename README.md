@@ -1,4 +1,7 @@
-# Plumbline
+# Plumbline (`Vibe-Coding-Ayasi`)
+
+[![Validate](https://github.com/AHMADYAZIDALFARISI/Vibe-Coding-Ayasi/actions/workflows/validate.yml/badge.svg)](https://github.com/AHMADYAZIDALFARISI/Vibe-Coding-Ayasi/actions/workflows/validate.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 Agent Skills that keep AI-assisted coding honest: inspect before editing, build the smallest correct change, design interfaces on purpose, and prove every claim with a command you actually ran.
 
@@ -34,7 +37,7 @@ Requirements for the scripts: Python 3.10+, PyYAML. `ui_probe.py` also needs `pl
 Claude Code, all projects:
 
 ```bash
-git clone <your-fork-url> plumbline
+git clone https://github.com/AHMADYAZIDALFARISI/Vibe-Coding-Ayasi.git plumbline
 mkdir -p ~/.claude/skills
 cp -R plumbline/skills/* ~/.claude/skills/
 ```
